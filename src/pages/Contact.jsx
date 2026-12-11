@@ -15,8 +15,14 @@ const socials = [
   { label: 'GitHub', href: profile.github },
 ]
 
+const resume = {
+  pt: { label: 'Currículo (PDF)', file: 'cv/Curriculo-Arthur-Domingos-PT.pdf' },
+  en: { label: 'Résumé (PDF)', file: 'cv/Resume-Arthur-Domingos-EN.pdf' },
+}
+
 export default function Contact() {
-  const { t } = useLang()
+  const { t, lang } = useLang()
+  const cv = resume[lang] ?? resume.pt
   const c = t.contact
   const [status, setStatus] = useState(null) // 'ok' | 'fail' | 'config'
   const {
@@ -56,6 +62,11 @@ export default function Contact() {
                 <a href={href} target="_blank" rel="noreferrer">{label} <span aria-hidden="true">↗</span></a>
               </li>
             ))}
+            <li>
+              <a href={`${import.meta.env.BASE_URL}${cv.file}`} target="_blank" rel="noreferrer">
+                {cv.label} <span aria-hidden="true">↓</span>
+              </a>
+            </li>
           </ul>
         </div>
 
