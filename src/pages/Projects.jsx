@@ -3,8 +3,10 @@ import Section from '../components/Section'
 import { useLang } from '../context/LanguageContext'
 import { projects } from '../data/content'
 
-// timeline dinâmica: ordenada por data, do mais antigo ao mais recente
-const timeline = [...projects].sort((a, b) => a.date.localeCompare(b.date))
+// destaques primeiro; dentro de cada grupo, do mais recente ao mais antigo
+const timeline = [...projects].sort(
+  (a, b) => Number(b.pinned) - Number(a.pinned) || b.date.localeCompare(a.date),
+)
 
 // '2024-04' -> 'abr/2024' (pt) ou 'Apr 2024' (en)
 function formatDate(date, lang) {

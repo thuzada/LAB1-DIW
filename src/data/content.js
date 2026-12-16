@@ -41,12 +41,12 @@ export const about = {
 }
 
 // pinned: true = recebe o selo "Destaque" (repositórios fixados no GitHub).
-// A timeline é ordenada pela data (AAAA-MM), do mais antigo ao mais recente.
+// Ordem na página: destaques primeiro; dentro de cada grupo, do mais recente ao mais antigo.
 // image (opcional): caminho de um GIF/print em public/projetos/, ex.: '/projetos/dayup.gif'.
 export const projects = [
   {
     id: 1,
-    pinned: true,
+    pinned: false,
     date: '2024-04',
     name: { pt: 'Descontrole Financeiro', en: 'Descontrole Financeiro' },
     description: {
@@ -59,7 +59,7 @@ export const projects = [
   },
   {
     id: 2,
-    pinned: true,
+    pinned: false,
     date: '2025-01',
     name: { pt: 'Sistema de Banco em C', en: 'Banking System in C' },
     description: {
@@ -72,7 +72,7 @@ export const projects = [
   },
   {
     id: 3,
-    pinned: true,
+    pinned: false,
     date: '2025-01',
     name: { pt: 'CRUD em Java', en: 'Java CRUD' },
     description: {
@@ -85,7 +85,7 @@ export const projects = [
   },
   {
     id: 4,
-    pinned: true,
+    pinned: false,
     date: '2025-02',
     name: { pt: 'Integração Java e PostgreSQL', en: 'Java and PostgreSQL Integration' },
     description: {
@@ -97,7 +97,7 @@ export const projects = [
   },
   {
     id: 5,
-    pinned: true,
+    pinned: false,
     date: '2025-02',
     name: { pt: 'Integração Spark e Eclipse', en: 'Spark and Eclipse Integration' },
     description: {
@@ -134,7 +134,7 @@ export const projects = [
   },
   {
     id: 8,
-    pinned: false,
+    pinned: true,
     date: '2025-04',
     name: { pt: 'Site de Dashboards com APIs', en: 'API Dashboards Website' },
     description: {
@@ -146,7 +146,7 @@ export const projects = [
   },
   {
     id: 9,
-    pinned: false,
+    pinned: true,
     date: '2026-08',
     name: { pt: 'Clima API', en: 'Weather API' },
     description: {
@@ -155,6 +155,30 @@ export const projects = [
     },
     tech: ['Java', 'API REST'],
     repo: 'https://github.com/thuzada/ClimaApi',
+  },
+  {
+    id: 10,
+    pinned: true,
+    date: '2026-12',
+    name: { pt: 'Extrator de Contratos com IA', en: 'AI Contract Extractor' },
+    description: {
+      pt: 'Extrai dados estruturados de contratos públicos em PDF, inclusive escaneados, com LLM e avaliação campo a campo contra os dados oficiais do PNCP.',
+      en: 'Extracts structured data from public contracts in PDF, including scanned ones, using an LLM, with field-by-field evaluation against official PNCP data.',
+    },
+    tech: ['Python', 'LangChain', 'Gemini', 'Pydantic'],
+    repo: 'https://github.com/thuzada/Extrator_de_contrato_IA',
+  },
+  {
+    id: 11,
+    pinned: true,
+    date: '2025-01',
+    name: { pt: 'SQLiteBank', en: 'SQLiteBank' },
+    description: {
+      pt: 'Sistema bancário em C com persistência em SQLite: contas, depósitos, saques, transferências, extratos e relatórios.',
+      en: 'Banking system in C with SQLite persistence: accounts, deposits, withdrawals, transfers, statements and reports.',
+    },
+    tech: ['C', 'SQLite'],
+    repo: 'https://github.com/thuzada/SQLiteBank',
   },
 ]
 
@@ -251,7 +275,7 @@ export const experiences = [
 export const ui = {
   pt: {
     nav: { about: 'Sobre', projects: 'Projetos', experience: 'Experiências', contact: 'Contato' },
-    projects: { title: 'Projetos', subtitle: 'Linha do tempo, do mais antigo ao mais recente.', repo: 'Ver repositório', pinned: 'Destaque' },
+    projects: { title: 'Projetos', subtitle: 'Destaques primeiro, depois do mais recente ao mais antigo.', repo: 'Ver repositório', pinned: 'Destaque' },
     experience: { title: 'Experiências', subtitle: 'Trabalho e estágios, em ordem cronológica.' },
     contact: {
       title: 'Contato',
@@ -283,7 +307,7 @@ export const ui = {
   },
   en: {
     nav: { about: 'About', projects: 'Projects', experience: 'Experience', contact: 'Contact' },
-    projects: { title: 'Projects', subtitle: 'Timeline, from oldest to newest.', repo: 'View repository', pinned: 'Featured' },
+    projects: { title: 'Projects', subtitle: 'Featured first, then newest to oldest.', repo: 'View repository', pinned: 'Featured' },
     experience: { title: 'Experience', subtitle: 'Work and internships, in chronological order.' },
     contact: {
       title: 'Contact',
