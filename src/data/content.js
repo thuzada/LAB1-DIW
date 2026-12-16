@@ -84,30 +84,6 @@ export const projects = [
     image: '/projetos/crud-java.gif',
   },
   {
-    id: 4,
-    pinned: false,
-    date: '2025-02',
-    name: { pt: 'Integração Java e PostgreSQL', en: 'Java and PostgreSQL Integration' },
-    description: {
-      pt: 'Integração de uma aplicação Java com banco de dados PostgreSQL.',
-      en: 'Integration of a Java application with a PostgreSQL database.',
-    },
-    tech: ['Java', 'PostgreSQL'],
-    repo: 'https://github.com/thuzada/Integracao-JAVA-e-PostegreSQL',
-  },
-  {
-    id: 5,
-    pinned: false,
-    date: '2025-02',
-    name: { pt: 'Integração Spark e Eclipse', en: 'Spark and Eclipse Integration' },
-    description: {
-      pt: 'Configuração e uso do framework Spark no Eclipse.',
-      en: 'Setting up and using the Spark framework in Eclipse.',
-    },
-    tech: ['Java', 'Spark', 'HTML'],
-    repo: 'https://github.com/thuzada/Integracao-Spark-e-Eclipse',
-  },
-  {
     id: 6,
     pinned: true,
     date: '2025-06',
@@ -118,19 +94,6 @@ export const projects = [
     },
     tech: ['TypeScript'],
     repo: 'https://github.com/thuzada/Dayup',
-  },
-  {
-    id: 7,
-    pinned: false,
-    date: '2024-12',
-    name: { pt: 'Calculadora Simples', en: 'Simple Calculator' },
-    description: {
-      pt: 'Calculadora desenvolvida em Python.',
-      en: 'Calculator built in Python.',
-    },
-    tech: ['Python'],
-    repo: 'https://github.com/thuzada/Calculadora-Simples',
-    image: '/projetos/calculadora.gif',
   },
   {
     id: 8,
